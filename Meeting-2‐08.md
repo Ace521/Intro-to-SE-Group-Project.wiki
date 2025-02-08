@@ -1,7 +1,12 @@
 Date: February 8, 2025 
-Time: (2:15 PM -
-Attendance: Andrew, Tyrese, Xiang, Tyriee
+
+Time: (2:15 PM - 3:00 PM)
+
 Scribe: Xiang
+
+Attendance: Andrew, Tyrese, Xiang, Tyriee
+
+
 
 We decided to review the Sprint 1 rubric to have a tracking of what needs to be completed and task assignments. By today the SRS document is 60% completed.
 
