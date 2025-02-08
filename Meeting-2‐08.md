@@ -1,4 +1,4 @@
-Date: February 8, 2025
+# Date: February 8, 2025
  
 Time: (2:15 PM - 3:00 PM)
 
@@ -7,14 +7,14 @@ Scribe: Xiang
 Attendance: Andrew, Tyrese, Xiang, Tyriee
 
 
+# Discussion: 
+We decided to review the Sprint 1 rubric to have a tracking of what needs to be completed and task assignments. Before this meeting, the SRS document is 60% completed.
 
-We decided to review the Sprint 1 rubric to have a tracking of what needs to be completed and task assignments. By today the SRS document is 60% completed.
-
-SRS Document Task Assignment:
+### SRS Document Task Assignment:
 - Section 1.4 : Tyrese
 - Section 5   : Andrew
 
-User Stories Brainstorm: 
+### User Stories Brainstorm: 
 - Customer
     1. Browsing and Searching
     2. Product Details
@@ -31,4 +31,8 @@ User Stories Brainstorm:
     2. Order Management
     3. User Management
 
-We decided to refer to the "Project Topic" document for our User Stories. Andrew worked on writing the User Stories. Tyrese have finished the SRS Section 1.4 and Andrew will finish Section 5 before Tuesday. 
+We decided to refer to the "Project Topic" document for our User Stories. 
+Andrew worked on writing the User Stories.
+Tyrese have finished the SRS Section 1.4 Reference. 
+# Task Assignment:
+- Andrew will finish Section 5 before Tuesday. 
