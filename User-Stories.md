@@ -1,6 +1,6 @@
-**High-Level User Stories**
+# **High-Level User Stories**
 
-**User 1:**   
+### **User 1:**   
 User story ID: 236345  
 Title: Buyer  
 Details:
@@ -8,7 +8,7 @@ Details:
 * Purchase items
 * Make payments accordingly
 
-**User 2:**   
+### **User 2:**   
 User story ID: 675581  
 Title: Seller   
 Details:
@@ -17,7 +17,7 @@ Details:
 * Set prices for item(s)
 * Receive payments for items purchased
 
-**User 3:**   
+### **User 3:**   
 User story ID: 079233   
 Title: Admin  
 Details:
