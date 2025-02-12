@@ -1,6 +1,6 @@
 # Date: February 11, 2025
 
-Time: (6:40 - End)
+Time: (6:40PM - 8:00PM)
 
 Scribe: Xiang
 
