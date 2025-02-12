@@ -1,12 +1,15 @@
 # Date: February 11, 2025
 
-Time: (Start - End)
+Time: (6:40 - End)
 
-Scribe: 
+Scribe: Xiang
 
-Attendance:
+Attendance: Xiang, Andrew, Tyrese, Tebit, Tyriee
 
 # Discussion:
+We reviewed our Sprint 1 rubric and started using issues for task management. We plan to get started with the class diagrams Andrew suggested to started learning JavaScript and Java by sharing tutorial links. We may potentially make more branches for safety purposes. 
 
 # Task Assignment:
-
+- Everyone need to review readme using Github Review.
+- Tyrese assigned issues for all the sections in the SRS documents for everyone.
+- Andrew will write up issues for sections of the readme document and assign it to everyone individually.
