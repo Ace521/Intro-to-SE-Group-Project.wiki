@@ -22,7 +22,7 @@
 
 ### **User 3:**   
 **User story ID:** 079233   
-**Title:** Buyer3
+**Title:** Buyer3  
 **Details:**
 * Searches for item 
 * Adds item to cart
