@@ -27,7 +27,18 @@
 
 ***
 
-### **User #4:**
+### **User #4:**  
+
+**User story ID:** 695109  
+**Title:** Seller4  
+**Details:**  
+* Adds an item to the listing
+* Changes the description of a different item on listing
+* Spams negative reviews at another seller's product listing 
+
+***
+
+### **User #5:**
 
 **User story ID:** 101966   
 **Title:** Seller4  
