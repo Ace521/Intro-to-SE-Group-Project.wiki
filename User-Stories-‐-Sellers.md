@@ -1,47 +1,46 @@
-# **User Stories - Sellers**
+#### User Story ID: S0001  
+Title: Register as a Seller  
+Details:  
+As a seller, I want to register my business on the website, so that I can start listing and selling my furniture products.
 
-### **User #1:**
+---
 
-**User story ID:** 970863  
-**Title:** Seller1  
-**Details:**  
-* Adds an item to the listing
+#### User Story ID: S0002  
+Title: Log In to Seller Dashboard  
+Details:  
+As a seller, I want to log in to my seller dashboard, so that I can manage my products and orders.
 
-***
+---
 
-### **User #2:**
+#### User Story ID: S0003  
+Title: Add New Products  
+Details:  
+As a seller, I want to add new furniture products to my inventory, so that I can make them available for Buyers to purchase.
 
-**User story ID:** 184317  
-**Title:** Seller2  
-**Details:**  
-* Changes the price of an item currently in the listing
+---
 
-***
+#### User Story ID: S0004  
+Title: Edit Product Details  
+Details:  
+As a seller, I want to edit the details of my products, so that I can keep my product information up to date.
 
-### **User #3:**
+---
 
-**User story ID:** 121597   
-**Title:** Seller3  
-**Details:**  
-* Removes an item they have listed
+#### User Story ID: S0005  
+Title: Manage Product Inventory  
+Details:  
+As a seller, I want to manage my product inventory, so that I can avoid overselling and ensure accurate availability.
 
-***
+---
 
-### **User #4:**  
+#### User Story ID: S0006  
+Title: View Buyer Orders  
+Details:  
+As a seller, I want to view orders placed by Buyers for my products, so that I can process and fulfill them in a timely manner.
 
-**User story ID:** 695109  
-**Title:** Seller4  
-**Details:**  
-* Adds an item to the listing
-* Changes the description of a different item on listing
-* Spams negative reviews at another seller's product listing 
+---
 
-***
-
-### **User #5:**
-
-**User story ID:** 101966   
-**Title:** Seller4  
-**Details:**  
-* Receives payment for an item they had listed that was purchased
-
+#### User Story ID: S0007  
+Title: Manage Seller Profile  
+Details:  
+As a seller, I want to manage my seller profile, so that I can maintain a professional presence on the website.
