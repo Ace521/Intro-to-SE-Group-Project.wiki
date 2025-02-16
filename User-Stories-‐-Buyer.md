@@ -45,7 +45,7 @@ Title: Log In to My Account
 Details:  
 As a registered Buyer, I want to log in to my account, so that I can access my saved information and order history.
 
---
+---
 
 #### User Story ID: B0008  
 Title: Make a Payment Securely  
