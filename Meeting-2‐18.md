@@ -10,7 +10,7 @@ Attendance: Andrew, Tyrese, Xiang, Tebit
 
 ## Crash Course from TA:
 ## Diagrams: SRS or Canvas? 
-- submit a zip file of all Diagrams drawn in a professional drawn software. do not hand draw, use google/Microsoft version. Recommended to put on wiki.
+submit a zip file of all Diagrams drawn in a professional drawn software. do not hand draw, use google/Microsoft version. Recommended to put on wiki.
 ### Architecture Diagram
 - user browser > ecommerce website > database
 ### Class Diagram
