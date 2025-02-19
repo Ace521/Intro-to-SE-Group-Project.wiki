@@ -16,25 +16,31 @@
 
 ***
 
-# Component-Level Design Diagram  
+# Component-Level Design Diagrams  
 
-[Insert Diagram Here]  
-
-***
-
-# Activity Functional Diagram  
-
-[Insert Diagram Here]  
+[Insert Diagrams Here]  
 
 ***
 
-# Sequence Diagram
+# Activity Functional Diagrams 
 
-[Insert Diagram Here]  
+[Insert Diagrams Here]  
 
 ***
 
-# Activity/Swimlane Diagram    
+# Sequence Diagrams
+
+[Insert Diagrams Here]  
+
+***
+
+# Activity/Swimlane Diagrams    
+
+[Insert Diagrams Here]  
+
+***
+
+# State Diagrams  
 
 [Insert Diagrams Here]  
 
