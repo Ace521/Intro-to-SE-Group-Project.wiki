@@ -22,19 +22,13 @@
 
 ***
 
-# Activity Functional Diagrams 
-
-[Insert Diagrams Here]  
-
-***
-
 # Sequence Diagrams
 
 [Insert Diagrams Here]  
 
 ***
 
-# Activity/Swimlane Diagrams    
+# Activity Diagrams    
 
 [Insert Diagrams Here]  
 
