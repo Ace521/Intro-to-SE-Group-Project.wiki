@@ -16,7 +16,7 @@ submit a zip file of all Diagrams drawn in a professional drawn software. do not
 ### Class Diagram
 - diagram showing all classes and how they interact with the code
 ### Component Diagram
-- not required for Sprint2S
+- not required for Sprint2
 ### Activity/UML/swim Case
 - do i have to make a user diagram or UI for each individual feature? can combine all in one user case
 ### Sequence Diagram
