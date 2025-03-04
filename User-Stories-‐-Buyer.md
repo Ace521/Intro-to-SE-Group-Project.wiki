@@ -37,3 +37,10 @@ As a Buyer, I want to proceed to checkout from my shopping cart, so that I can c
 Title: Make a Payment Securely  
 Details:  
 As a Buyer, I want to make a payment securely using my preferred payment method (e.g., credit card, PayPal), so that I can complete my purchase with confidence.
+
+---
+
+#### User Story ID: B0007  
+Title: Compare Products  
+Details:  
+As a Buyer, I want to be able to compare two products to identify which better suits my wants/needs
