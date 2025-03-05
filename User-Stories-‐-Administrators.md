@@ -1,7 +1,7 @@
 #### User Story ID: A0001  
-Title: Manage Sellers  
+Title: Manage Users
 Details:  
-As an admin, I want to approve, suspend, or remove seller accounts, so that I can ensure only legitimate sellers are on the platform.
+As an admin, I want to approve, suspend, or remove accounts, so that I can ensure only legitimate sellers are on the platform.
 
 ---
 
@@ -18,29 +18,3 @@ Details:
 As an admin, I want to view all Buyer orders across all sellers, so that I can monitor sales activity and resolve any issues.
 
 ---
-
-#### User Story ID: A0004  
-Title: Manage Website Content  
-Details:  
-As an admin, I want to manage website content, so that I can keep the website up to date and engaging for Buyers.
-
----
-
-#### User Story ID: A0005  
-Title: Manage Buyer Accounts  
-Details:  
-As an admin, I want to manage Buyer accounts, so that I can ensure a safe and positive experience for all users.
-
----
-
-#### User Story ID: A0006  
-Title: Monitor Website Performance  
-Details:  
-As an admin, I want to monitor website performance, so that I can ensure a seamless experience for users.
-
----
-
-#### User Story ID: A0007  
-Title: Manage User Roles and Permissions  
-Details:  
-As an admin, I want to manage user roles and permissions, so that I can control access to different parts of the platform.
