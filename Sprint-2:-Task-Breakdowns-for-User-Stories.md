@@ -81,13 +81,26 @@
 ***
 
 ## A0001 (Admin #1) - Administrators Should be Able to Manage User Accounts
+1. Create a search bar function
+2. Implement a search function that takes in keywords
+3. Display search results, including user's name and their activity
+4. Create a separate page for user's activity, showing their history, past orders, etc.
+5. Implement a block and accept button that allows the administrator to approve or block new and existing users
 
 ***
 
 ## A0002 (Admin #2) - Administrators Should be Able to Manage Products
+1. Create a search bar function
+2. Implement search filters that sort based on different categories (price, rating, etc.)
+3. Display the products found in search results and their price, image, description, etc.
+4. Implement an add, delete, and edit function that allows administrators to modify the products and decide if it is acceptable to be on the listings
 
 ***
 
 ## A0003 (Admin #3) - Administrators Should be Able to Monitor Orders
+1. Implement an orders page displaying all orders
+2. Create a search bar function
+3. Display search results based on orders made by a specific user
+4. Implement a flagging function that allows administrators to flag specific orders 
 
 
