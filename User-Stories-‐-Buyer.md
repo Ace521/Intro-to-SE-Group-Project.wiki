@@ -58,3 +58,10 @@ As a Buyer, I want to make a payment securely using my preferred payment method 
 Title: Log Out of My Account  
 Details:  
 As a Buyer, I want to log out of my account, so that I can ensure my account remains secure when I am done using the website.
+
+---
+
+#### User Story ID: B0010
+Title: Compare Products
+Details:
+As a Buyer, I want to be able to compare multiple products to see which product better suits my wants/needs
