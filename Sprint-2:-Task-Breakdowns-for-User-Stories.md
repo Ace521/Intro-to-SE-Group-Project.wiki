@@ -1,4 +1,4 @@
-# U0001 & U0002 (Users #1 and Users #2) - Users of Any Role Should be able to Create an Account and Log In/Out of their Accounts to Perform their Roles
+### U0001 & U0002 (Users #1 and Users #2) - Users of Any Role Should be able to Create an Account and Log In/Out of their Accounts to Perform their Roles
 1. Create a log in screen prompting users to create an account or enter their existing username and password to enter
 2. If logging in, validate to see if credentials are correct
       - If username and/or password are correct, continue forward to the site
@@ -11,7 +11,7 @@
 
 ***
 
-# B0001 & B0002 & B0003 (Buyer #1, Buyer #2, Buyer #3) - Buyers Should be Able to Search for Specific Products Using Key Words and Categories 
+### B0001 & B0002 & B0003 (Buyer #1, Buyer #2, Buyer #3) - Buyers Should be Able to Search for Specific Products Using Key Words and Categories 
 1. Create a search bar for users to type key words to search for
 2. Implement search filters and sorting options
 3. Implement different categories for different products (price, ratings, etc.)
@@ -20,7 +20,7 @@
 
 ***
 
-# B0004 & B0005 & B0006 (Buyer #4, Buyer #5, and Buyer #6) - Should be Able to Add Items to Cart and Proceed to Checkout to Purchase Products
+### B0004 & B0005 (Buyer #4 and Buyer #5) - Should be Able to Add Items to Cart and Proceed to Checkout to Purchase Products
 1. Create a shopping cart button
 2. Implement a button that allows buyers to add items to cart
 3. Displays number of items within cart
@@ -32,14 +32,18 @@
 
 ***
 
-# B0007 (Buyer #7) - Buyers Should be Able to Compare Products
+### B0006 (Buyer #6) - Buyers Should be Able to Compare Products
 1. Create a compare button on items listing
 2. Implement a way for buyers to be able to add items to comparison
 3. Display the differences of all products up for comparison (price, rating, components, etc.)
 
 ***
+### B0007 (Buyer #7) - Buyers Should be Able to Return Purchased Products
+1. 
 
-# S0001 (Seller #1) - Sellers Should be Able to Add Items to the Listing
+***
+
+### S0001 (Seller #1) - Sellers Should be Able to Add Items to the Listing
 1. Add a "Add Product" button to allow sellers to add an item for listing
 2. Send Seller to a different page about the new item's information, allowing them to enter information about the product (price, description, image, etc.)
 3. Add a "Save" and "Save as Draft" button on page to send the item to listing or to save it to edit later
@@ -49,7 +53,7 @@
 
 ***
 
-# S0002 (Seller #2) - Sellers Should be Able to Edit Items on Listing
+### S0002 (Seller #2) - Sellers Should be Able to Edit Items on Listing
 1. Add a "Edit Product" button next to their list of current products on listing
 2. Send Seller to a new page showing all the information on the product
 3. Add a "Save" button to the page for Sellers to save any changes
@@ -58,4 +62,16 @@
        - If changes were made, display product on listing with new information
 
 ***
+
+### S0003 (Seller #3) - Sellers Should be Able to Receive Payments for Items Purchased by Buyers
+1. Create a "Payment Information" button that sends the Seller to a different page
+2. Create an "Edit Information" button on the new page that prompts Sellers to verify their payment information
+3. Verify payment method
+4. If buyer purchased product from seller, send payment to Seller's payment information
+
+***
+
+### S0004 (Seller #4) - Sellers Should be Able to View All Orders of their Product
+1. Create an "Orders" button, sending Sellers to a different page
+2. Display list of orders Buyers made towards their product
 
