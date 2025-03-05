@@ -6,15 +6,15 @@ As a seller, I want to add new furniture products to my inventory, so that I can
 ---
 
 #### User Story ID: S0002  
-Title: Edit Product Details  
-Details:  
+Title: Edit Product Details    
+Details:    
 As a seller, I want to edit the details of my products, so that I can keep my product information up to date.
 
 ---
 
 #### User Story ID: S0003  
-Title: Receive Payments 
-Details:  
+Title: Receive Payments   
+Details:    
 As a seller, I want to be able to receive payments for products that Buyers had purchased
 
 ---
