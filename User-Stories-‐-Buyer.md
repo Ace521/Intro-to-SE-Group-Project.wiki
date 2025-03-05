@@ -13,8 +13,8 @@ As a Buyer, I want to search for specific furniture items using keywords, so tha
 ---
 
 #### User Story ID: B0003  
-Title: View Product Details  
-Details:  
+Title: View Product Details    
+Details:    
 As a Buyer, I want to view detailed information about a product, so that I can make an informed decision before purchasing.
 
 ---
@@ -28,19 +28,19 @@ As a Buyer, I want to add furniture items to my shopping cart, so that I can pur
 
 #### User Story ID: B0005  
 Title: Proceed to Checkout  
-Details:  
+Details:   
 As a Buyer, I want to proceed to checkout from my shopping cart, so that I can complete my purchase.
 
 ---
 
 #### User Story ID: B0006
-Title: Compare Products
-Details:
+Title: Compare Products  
+Details:  
 As a Buyer, I want to be able to compare multiple products to see which product better suits my wants/needs
 
 ---
 
 ### User Story ID: B0007
-Title: Return Product
-Details:
+Title: Return Product  
+Details:  
 As a Buyer, I want to have the opportunity to return any products I purchased if I regret my choice
