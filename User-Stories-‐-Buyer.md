@@ -34,13 +34,27 @@ As a Buyer, I want to proceed to checkout from my shopping cart, so that I can c
 ---
 
 #### User Story ID: B0006  
+Title: Create an Account  
+Details:  
+As a Buyer, I want to create an account on the website, so that I can save my personal information and track my orders.
+
+---
+
+#### User Story ID: B0007  
+Title: Log In to My Account  
+Details:  
+As a registered Buyer, I want to log in to my account, so that I can access my saved information and order history.
+
+---
+
+#### User Story ID: B0008  
 Title: Make a Payment Securely  
 Details:  
 As a Buyer, I want to make a payment securely using my preferred payment method (e.g., credit card, PayPal), so that I can complete my purchase with confidence.
 
 ---
 
-#### User Story ID: B0007  
-Title: Compare Products  
+#### User Story ID: B0009  
+Title: Log Out of My Account  
 Details:  
-As a Buyer, I want to be able to compare two products to identify which better suits my wants/needs
+As a Buyer, I want to log out of my account, so that I can ensure my account remains secure when I am done using the website.
