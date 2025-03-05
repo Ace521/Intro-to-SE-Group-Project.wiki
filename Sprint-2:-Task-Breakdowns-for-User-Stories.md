@@ -39,7 +39,10 @@
 
 ***
 ### B0007 (Buyer #7) - Buyers Should be Able to Return Purchased Products
-1. 
+1. Create an "Orders" button that sends users to a page listing their past orders 
+2. Implement a "Return" button next to the orders that can be returned
+3. Display message asking for the reason why the Buyer is requesting to return product
+4. Display a confirmation message after the return goes through
 
 ***
 
