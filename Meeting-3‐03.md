@@ -1,6 +1,6 @@
 # Date: March 3, 2025
 
-Time: (6:30PM - End)
+Time: (6:30PM - 7:30PM)
 
 Scribe: Xiang
 
