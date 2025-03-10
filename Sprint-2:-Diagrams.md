@@ -1,6 +1,6 @@
 # Architecture Diagram  
 
-[Insert Diagram Here]
+![Architecture Diagram SE Sprint 2 Submission](https://github.com/user-attachments/assets/a48a4c6d-5676-4a19-8625-0b68ca47d427)
 
 ***
 
