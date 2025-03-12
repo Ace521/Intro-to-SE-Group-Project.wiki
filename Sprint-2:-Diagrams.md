@@ -6,7 +6,8 @@
 
 # Class Diagram  
 
-[Insert Diagram Here] 
+![Class Diagram - Group #7 drawio (1)](https://github.com/user-attachments/assets/b33513ec-aaf2-40a3-a5f8-f2c08fb4b5ab)
+
 
 *** 
 
