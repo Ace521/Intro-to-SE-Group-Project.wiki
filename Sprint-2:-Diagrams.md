@@ -20,7 +20,8 @@
 
 # Component-Level Design Diagrams  
 
-[Insert Diagrams Here]  
+![Component Diagram for Model SE Sprint 2](https://github.com/user-attachments/assets/da85ccf6-3117-4864-813e-5b59887459b6)
+ The diagram represents the interactions between different actors and system components in an e-commerce platform. It illustrates how users manage accounts, browse products, place orders, and process payments while admins oversee operations to ensure platform integrity.
 
 [Insert 1-2 sentences about logic/process behind diagram(s) here]
 ***
