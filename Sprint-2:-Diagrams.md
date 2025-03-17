@@ -6,8 +6,7 @@ The Architecture Diagram provides an overview of the system and it's structure a
 
 # Class Diagram  
 
-
-[Untitled Diagram.drawio.pdf](https://github.com/user-attachments/files/19278972/Untitled.Diagram.drawio.pdf)
+![Class Diagram](https://github.com/user-attachments/assets/5de71c11-457d-4cb8-8d5f-9e7c77607c7f)
 
 
 The process behind the Class Diagram is that the different users with unique roles are connected to each other but are also different and are connected to different aspects behind the program. The buyers are connected to the shopping cart whereas the sellers are connected to the items connected to the cart while the Administrators monitor everything.
