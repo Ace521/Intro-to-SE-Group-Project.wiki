@@ -31,7 +31,9 @@ The diagram represents the interactions between different actors and system comp
 # Sequence Diagrams
 ![User #1 Sequence](https://github.com/user-attachments/assets/4f9e4fed-06d5-4775-a80a-75a70c1134ad)
 ![User #2 Sequence](https://github.com/user-attachments/assets/5374b888-ff38-4dc7-b04d-fe47ef3b0274)
-
+![Buyer #1 Sequence](https://github.com/user-attachments/assets/8bd8a9d1-304c-44ad-972f-88b30d9a8d36)
+![Buyer #2 Sequence](https://github.com/user-attachments/assets/3b1b6dd2-7fe5-46c6-b6f7-f3cd8c9956d0)
+![Buyer #3 Sequence](https://github.com/user-attachments/assets/f4906351-32eb-4fe0-a4dc-f2e34a9a2597)
 ![Buyer #4 Sequence](https://github.com/user-attachments/assets/c225dd32-344f-4383-87e2-ce772a32e182)
 ![Buyer #5 Sequence](https://github.com/user-attachments/assets/6eb62951-686c-44b2-a8ce-4f616dedf10e)
 ![Buyer #6 Sequence](https://github.com/user-attachments/assets/68e1f81b-0dea-47fb-bab5-1411ec2e1f90)
@@ -51,7 +53,9 @@ The sequence diagrams shows the process behind how the actions interact with the
 # Activity Diagrams    
 ![User #1 Activity](https://github.com/user-attachments/assets/567e07a2-1fb7-46d6-a7c6-959feeb1c942)
 ![User #2 Activity](https://github.com/user-attachments/assets/a2473e5d-b5db-4d83-9a35-94ff89b769f6)
-
+![Buyer #1 Activity](https://github.com/user-attachments/assets/de9d92ff-8f7a-42a1-91b9-d95f1c3d5252)
+![Buyer #2 Activity](https://github.com/user-attachments/assets/8911fc03-5640-46bb-b760-062b5bc43d7f)
+![Buyer #3 Activity](https://github.com/user-attachments/assets/037eed50-7aa4-4807-85f0-ecbd4f96e637)
 ![Buyer #4 Activity](https://github.com/user-attachments/assets/e0585e8c-83af-4835-aafe-abfcfa9cc336)
 ![Buyer #5 Activity](https://github.com/user-attachments/assets/30105832-6b84-45ba-ba5d-de34d862b7ff)
 ![Buyer #6 Activity](https://github.com/user-attachments/assets/2fd0ab31-0631-449e-ba5e-c17d455761b9)
@@ -71,7 +75,9 @@ The Activity Diagrams shows the different actions within the system, focusing on
 # State Diagrams  
 ![User #1 State](https://github.com/user-attachments/assets/d1f1caa9-ed3d-4f43-aff8-0705c149d9f5)
 ![User #2 State](https://github.com/user-attachments/assets/f74efa74-0531-41b7-b47e-e9d73fced728)
-
+![Buyer #1 State](https://github.com/user-attachments/assets/dfe3f336-f5bc-4ee3-85e0-add6f9dea1a9)
+![Buyer #2 State](https://github.com/user-attachments/assets/bf5ea8d0-b29a-4023-8cc7-f03e9fcc176a)
+![Buyer #3 State](https://github.com/user-attachments/assets/84fe6fbb-95fa-44d1-905d-a0b24891450f)
 ![Buyer #4 and Buyer #5 State](https://github.com/user-attachments/assets/83575900-7da2-4145-a6b3-2182cfc3e959)
 ![Buyer #6 State](https://github.com/user-attachments/assets/b0d94ed3-86ed-4d2d-b5d9-aa7f6b3c40ba)
 ![Buyer #7 State](https://github.com/user-attachments/assets/3ad1a160-7304-4d45-8a65-b3aeb01faf97)
