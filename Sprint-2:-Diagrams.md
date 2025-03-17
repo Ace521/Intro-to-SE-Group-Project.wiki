@@ -6,7 +6,7 @@ The Architecture Diagram provides an overview of the system and it's structure a
 
 # Class Diagram  
 
-![Class Diagram](https://github.com/user-attachments/assets/5de71c11-457d-4cb8-8d5f-9e7c77607c7f)
+![Test](https://github.com/user-attachments/assets/f2f67034-e3f0-4b85-8aaf-535fc0d1f64a)
 
 
 The process behind the Class Diagram is that the different users with unique roles are connected to each other but are also different and are connected to different aspects behind the program. The buyers are connected to the shopping cart whereas the sellers are connected to the items connected to the cart while the Administrators monitor everything.
@@ -86,5 +86,6 @@ The activity diagrams shows the different actions within the system, focusing on
 The state diagrams depict the various states an object or system can be throughout each iteration. They show how the system transitions between states based on specific events or conditions while demonstrating how inputs can impact the system's decisions.
 
  
-
+# Use Case Diagrams
+![usercase (1)](https://github.com/user-attachments/assets/000e8b1d-790c-401c-8f0f-3c837f644972)
 
