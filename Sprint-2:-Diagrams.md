@@ -21,6 +21,7 @@ The Use Case Diagrams illustrates the role each user class (Admin, Buyer, Seller
 # Component-Level Design Diagrams  
 
 ![Model Component](https://github.com/user-attachments/assets/a7df1cee-7120-482a-bcdb-2e4fbb7b4f6b)
+![Controller Component](https://github.com/user-attachments/assets/0d33fc7f-4cb6-4d74-b30a-9ee72536993c)
 
  
 The diagram represents the interactions between different actors and system components in an e-commerce platform. It illustrates how users manage accounts, browse products, place orders, and process payments while admins oversee operations to ensure platform integrity.
