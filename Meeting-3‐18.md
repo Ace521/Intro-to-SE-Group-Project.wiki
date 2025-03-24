@@ -1,4 +1,4 @@
-Date: March 18, 2025
+Date: March 18, 2025  
 Time: (6:30 - 7:30)
 
 Scribe: Andrew Eikel
